@@ -1,0 +1,8 @@
+claude_usage.jsonl
+.env
+backend/.env
+data/*.jsonl
+data/*.db
+.venv/
+venv/
+__pycache__/
